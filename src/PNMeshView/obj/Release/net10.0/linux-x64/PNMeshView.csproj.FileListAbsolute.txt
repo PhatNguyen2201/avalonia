@@ -1,0 +1,465 @@
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.deps.json
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.runtimeconfig.json
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Base.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Controls.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.DesignerSupport.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Dialogs.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Markup.Xaml.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Markup.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Metal.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.MicroCom.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.OpenGL.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Vulkan.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Desktop.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Fonts.Inter.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.FreeDesktop.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Native.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Remote.Protocol.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Skia.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Themes.Fluent.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Win32.Automation.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Win32.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.X11.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/CommunityToolkit.Mvvm.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/HarfBuzzSharp.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/MicroCom.Runtime.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/OpenTK.Mathematics.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/SkiaSharp.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Tmds.DBus.Protocol.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libHarfBuzzSharp.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSkiaSharp.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.CSharp.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.VisualBasic.Core.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.VisualBasic.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.Win32.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.Win32.Registry.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.AppContext.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Buffers.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Concurrent.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Immutable.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.NonGeneric.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Specialized.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.Annotations.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.DataAnnotations.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.EventBasedAsync.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.TypeConverter.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Configuration.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Console.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Core.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.Common.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.DataSetExtensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Contracts.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Debug.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.DiagnosticSource.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.FileVersionInfo.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Process.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.StackTrace.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.TextWriterTraceListener.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Tools.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.TraceSource.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Tracing.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Drawing.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Drawing.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Dynamic.Runtime.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Formats.Asn1.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Formats.Tar.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.Calendars.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.Extensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.Brotli.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.FileSystem.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.ZipFile.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.AccessControl.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.DriveInfo.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.Watcher.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.IsolatedStorage.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.MemoryMappedFiles.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipelines.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipes.AccessControl.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipes.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.UnmanagedMemoryStream.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.AsyncEnumerable.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Expressions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Parallel.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Queryable.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Memory.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Http.Json.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Http.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.HttpListener.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Mail.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.NameResolution.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.NetworkInformation.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Ping.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Quic.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Requests.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Security.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.ServerSentEvents.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.ServicePoint.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Sockets.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebClient.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebHeaderCollection.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebProxy.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebSockets.Client.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebSockets.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Numerics.Vectors.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Numerics.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ObjectModel.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.CoreLib.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.DataContractSerialization.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Uri.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Xml.Linq.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Xml.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.DispatchProxy.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.ILGeneration.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.Lightweight.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Extensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Metadata.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.TypeExtensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.Reader.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.ResourceManager.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.Writer.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.CompilerServices.Unsafe.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.CompilerServices.VisualC.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Extensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Handles.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.JavaScript.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.RuntimeInformation.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Intrinsics.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Loader.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Numerics.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Formatters.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Json.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Xml.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.AccessControl.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Claims.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Algorithms.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Cng.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Csp.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Encoding.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.OpenSsl.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Primitives.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.X509Certificates.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Principal.Windows.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Principal.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.SecureString.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ServiceModel.Web.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ServiceProcess.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.CodePages.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.Extensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encodings.Web.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Json.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.RegularExpressions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.AccessControl.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Channels.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Overlapped.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Dataflow.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Extensions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Parallel.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Thread.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.ThreadPool.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Timer.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Transactions.Local.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Transactions.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ValueTuple.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Web.HttpUtility.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Web.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Windows.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.Linq.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.ReaderWriter.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.Serialization.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XDocument.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XPath.XDocument.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XPath.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XmlDocument.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XmlSerializer.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/WindowsBase.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/mscorlib.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/netstandard.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/createdump
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Globalization.Native.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.IO.Compression.Native.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Native.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Net.Security.Native.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Security.Cryptography.Native.OpenSsl.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrgc.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrgcexp.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrjit.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libcoreclr.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libcoreclrtraceptprovider.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libhostfxr.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libhostpolicy.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libmscordaccore.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libmscordbi.so
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.AssemblyReference.cache
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/Avalonia/Resources.Inputs.cache
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/Avalonia/resources
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.GeneratedMSBuildEditorConfig.editorconfig
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.AssemblyInfoInputs.cache
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.AssemblyInfo.cs
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.CoreCompileInputs.cache
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.Up2Date
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/refint/PNMeshView.dll
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.genruntimeconfig.cache
+/home/phatnguyen/Documents/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/ref/PNMeshView.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.deps.json
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.runtimeconfig.json
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/PNMeshView.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Base.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Controls.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.DesignerSupport.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Dialogs.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Markup.Xaml.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Markup.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Metal.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.MicroCom.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.OpenGL.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Vulkan.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Desktop.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Fonts.Inter.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.FreeDesktop.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Native.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Remote.Protocol.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Skia.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Themes.Fluent.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Win32.Automation.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.Win32.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Avalonia.X11.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/CommunityToolkit.Mvvm.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/HarfBuzzSharp.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/MicroCom.Runtime.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/OpenTK.Mathematics.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/SkiaSharp.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Tmds.DBus.Protocol.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libHarfBuzzSharp.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSkiaSharp.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.CSharp.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.VisualBasic.Core.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.VisualBasic.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.Win32.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/Microsoft.Win32.Registry.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.AppContext.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Buffers.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Concurrent.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Immutable.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.NonGeneric.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.Specialized.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Collections.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.Annotations.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.DataAnnotations.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.EventBasedAsync.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.TypeConverter.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ComponentModel.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Configuration.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Console.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Core.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.Common.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.DataSetExtensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Data.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Contracts.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Debug.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.DiagnosticSource.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.FileVersionInfo.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Process.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.StackTrace.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.TextWriterTraceListener.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Tools.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.TraceSource.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Diagnostics.Tracing.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Drawing.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Drawing.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Dynamic.Runtime.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Formats.Asn1.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Formats.Tar.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.Calendars.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.Extensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Globalization.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.Brotli.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.FileSystem.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.ZipFile.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Compression.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.AccessControl.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.DriveInfo.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.Watcher.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.FileSystem.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.IsolatedStorage.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.MemoryMappedFiles.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipelines.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipes.AccessControl.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.Pipes.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.UnmanagedMemoryStream.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.IO.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.AsyncEnumerable.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Expressions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Parallel.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.Queryable.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Linq.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Memory.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Http.Json.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Http.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.HttpListener.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Mail.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.NameResolution.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.NetworkInformation.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Ping.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Quic.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Requests.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Security.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.ServerSentEvents.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.ServicePoint.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.Sockets.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebClient.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebHeaderCollection.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebProxy.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebSockets.Client.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.WebSockets.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Net.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Numerics.Vectors.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Numerics.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ObjectModel.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.CoreLib.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.DataContractSerialization.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Uri.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Xml.Linq.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Private.Xml.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.DispatchProxy.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.ILGeneration.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.Lightweight.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Emit.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Extensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Metadata.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.TypeExtensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Reflection.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.Reader.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.ResourceManager.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Resources.Writer.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.CompilerServices.Unsafe.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.CompilerServices.VisualC.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Extensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Handles.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.JavaScript.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.RuntimeInformation.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.InteropServices.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Intrinsics.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Loader.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Numerics.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Formatters.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Json.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.Xml.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.Serialization.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Runtime.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.AccessControl.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Claims.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Algorithms.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Cng.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Csp.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Encoding.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.OpenSsl.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.Primitives.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.X509Certificates.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Cryptography.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Principal.Windows.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.Principal.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.SecureString.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Security.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ServiceModel.Web.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ServiceProcess.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.CodePages.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.Extensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encoding.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Encodings.Web.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.Json.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Text.RegularExpressions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.AccessControl.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Channels.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Overlapped.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Dataflow.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Extensions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.Parallel.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Tasks.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Thread.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.ThreadPool.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.Timer.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Threading.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Transactions.Local.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Transactions.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.ValueTuple.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Web.HttpUtility.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Web.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Windows.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.Linq.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.ReaderWriter.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.Serialization.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XDocument.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XPath.XDocument.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XPath.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XmlDocument.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.XmlSerializer.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.Xml.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/System.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/WindowsBase.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/mscorlib.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/netstandard.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/createdump
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Globalization.Native.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.IO.Compression.Native.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Native.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Net.Security.Native.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libSystem.Security.Cryptography.Native.OpenSsl.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrgc.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrgcexp.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libclrjit.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libcoreclr.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libcoreclrtraceptprovider.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libhostfxr.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libhostpolicy.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libmscordaccore.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/libmscordbi.so
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.AssemblyReference.cache
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/Avalonia/Resources.Inputs.cache
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/Avalonia/resources
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.GeneratedMSBuildEditorConfig.editorconfig
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.AssemblyInfoInputs.cache
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.AssemblyInfo.cs
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.CoreCompileInputs.cache
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.csproj.Up2Date
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/refint/PNMeshView.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/PNMeshView.genruntimeconfig.cache
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/obj/Release/net10.0/linux-x64/ref/PNMeshView.dll
+/home/phatnguyen/Documents/Antigravity Project/avalonia/src/PNMeshView/bin/Release/net10.0/linux-x64/MathNet.Numerics.dll

@@ -1,0 +1,253 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:PNMeshView.ViewModels"
+        xmlns:rendering="using:PNMeshView.Rendering"
+        x:Class="PNMeshView.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Title="PNMeshView"
+        Width="1280" Height="800"
+        MinWidth="800" MinHeight="500"
+        WindowStartupLocation="CenterScreen"
+        DragDrop.AllowDrop="True">
+
+    <Window.Styles>
+        <!-- Sidebar item style -->
+        <Style Selector="Border.sidebarItem">
+            <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorDefaultBrush}"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="Margin" Value="0,0,0,6"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource CardStrokeColorDefaultBrush}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+
+        <Style Selector="Border.sidebarItem:pointerover">
+            <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorSecondaryBrush}"/>
+        </Style>
+    </Window.Styles>
+
+    <DockPanel>
+        <!-- ===== TOP TOOLBAR ===== -->
+        <Border DockPanel.Dock="Top"
+                Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
+                Padding="10,8"
+                BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                BorderThickness="0,0,0,1">
+            <DockPanel>
+                <StackPanel Orientation="Horizontal" Spacing="8" DockPanel.Dock="Left">
+                    <!-- Open File -->
+                    <Button Name="OpenFileButton" Click="OnOpenFileClick"
+                            ToolTip.Tip="Open 3D file (STL, OBJ, PLY)">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="📂" FontSize="16"/>
+                            <TextBlock Text="Open File" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
+
+                    <!-- Wireframe Toggle -->
+                    <ToggleButton IsChecked="{Binding IsWireframe}"
+                                  ToolTip.Tip="Toggle wireframe mode">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="🔲" FontSize="16"/>
+                            <TextBlock Text="Wireframe" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ToggleButton>
+
+                    <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
+
+                    <!-- Reset Camera -->
+                    <Button Command="{Binding ResetCameraCommand}"
+                            ToolTip.Tip="Reset camera to fit all objects">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="🎯" FontSize="16"/>
+                            <TextBlock Text="Reset View" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
+
+                    <!-- Show OBB Toggle -->
+                    <ToggleButton IsChecked="{Binding ShowObb}"
+                                  ToolTip.Tip="Toggle Oriented Bounding Box">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="📦" FontSize="16"/>
+                            <TextBlock Text="OBB" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ToggleButton>
+
+                    <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
+
+                    <!-- Theme Toggle -->
+                    <ToggleButton Name="ThemeToggle" Click="OnThemeToggleClick"
+                                  ToolTip.Tip="Switch Dark/Light theme">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Name="ThemeIcon" Text="🌙" FontSize="16"/>
+                            <TextBlock Name="ThemeLabel" Text="Dark" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ToggleButton>
+                </StackPanel>
+
+                <!-- Status text on the right -->
+                <TextBlock DockPanel.Dock="Right" Text="{Binding StatusText}"
+                           VerticalAlignment="Center" HorizontalAlignment="Right"
+                           Opacity="0.6" FontSize="12" Margin="12,0"/>
+            </DockPanel>
+        </Border>
+
+        <!-- ===== STATUS BAR ===== -->
+        <Border DockPanel.Dock="Bottom"
+                Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
+                Padding="10,5"
+                BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                BorderThickness="0,1,0,0">
+            <StackPanel Orientation="Horizontal" Spacing="16">
+                <TextBlock Text="Mouse: Left=Rotate | Middle/Right=Pan | Scroll=Zoom"
+                           Opacity="0.5" FontSize="11"/>
+            </StackPanel>
+        </Border>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <Grid ColumnDefinitions="280,Auto,*">
+            <!-- ===== LEFT SIDEBAR ===== -->
+            <Border Grid.Column="0" Padding="10,10">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Text="Scene Objects"
+                               FontWeight="SemiBold" FontSize="14"
+                               Opacity="0.8" Margin="4,0,0,10"/>
+
+                    <!-- Object list or empty state -->
+                    <Panel>
+                        <!-- Empty state -->
+                        <Border IsVisible="{Binding !Objects.Count}"
+                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                Padding="20">
+                            <StackPanel HorizontalAlignment="Center" Spacing="8">
+                                <TextBlock Text="📁" FontSize="32" HorizontalAlignment="Center"
+                                           Opacity="0.4"/>
+                                <TextBlock Text="No objects loaded" Opacity="0.5"
+                                           FontSize="13" HorizontalAlignment="Center"/>
+                                <TextBlock Text="Click Open File or drag&#xA;3D files here"
+                                           Opacity="0.4" FontSize="11"
+                                           HorizontalAlignment="Center" TextAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Object list -->
+                        <ScrollViewer>
+                            <ItemsControl ItemsSource="{Binding Objects}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:SceneObjectViewModel">
+                                        <Border Classes="sidebarItem">
+                                            <StackPanel Spacing="8">
+                                                <!-- Row 1: Name + buttons -->
+                                                <DockPanel>
+                                                    <StackPanel DockPanel.Dock="Right"
+                                                                Orientation="Horizontal" Spacing="4">
+                                                        <!-- Color button -->
+                                                        <Button Name="ColorButton"
+                                                                Tag="{Binding}"
+                                                                Click="OnColorButtonClick"
+                                                                Width="28" Height="28"
+                                                                Padding="0"
+                                                                CornerRadius="6"
+                                                                ToolTip.Tip="Change color">
+                                                            <Border Width="16" Height="16"
+                                                                    CornerRadius="4"
+                                                                    Background="{Binding ColorBrush}"/>
+                                                        </Button>
+
+                                                        <!-- Visibility toggle -->
+                                                        <ToggleButton IsChecked="{Binding IsVisible}"
+                                                                      Width="28" Height="28"
+                                                                      Padding="0"
+                                                                      ToolTip.Tip="Toggle visibility">
+                                                            <Panel>
+                                                                <TextBlock Text="👁" FontSize="14"
+                                                                           IsVisible="{Binding IsVisible}"
+                                                                           HorizontalAlignment="Center"
+                                                                           VerticalAlignment="Center"/>
+                                                                <TextBlock Text="👁" FontSize="14"
+                                                                           IsVisible="{Binding !IsVisible}"
+                                                                           Opacity="0.3"
+                                                                           HorizontalAlignment="Center"
+                                                                           VerticalAlignment="Center"/>
+                                                            </Panel>
+                                                        </ToggleButton>
+
+                                                        <!-- Remove button -->
+                                                        <Button Command="{Binding $parent[ItemsControl].((vm:MainViewModel)DataContext).RemoveObjectCommand}"
+                                                                CommandParameter="{Binding}"
+                                                                Width="28" Height="28"
+                                                                Padding="0"
+                                                                ToolTip.Tip="Remove object">
+                                                            <TextBlock Text="✕" FontSize="12"
+                                                                       Foreground="#CC6666"
+                                                                       HorizontalAlignment="Center"
+                                                                       VerticalAlignment="Center"/>
+                                                        </Button>
+                                                    </StackPanel>
+
+                                                    <TextBlock Text="{Binding Name}"
+                                                               FontSize="12"
+                                                               VerticalAlignment="Center"
+                                                               TextTrimming="CharacterEllipsis"
+                                                               Margin="0,0,8,0"/>
+                                                </DockPanel>
+
+                                                <!-- Row 2: Opacity slider -->
+                                                <DockPanel>
+                                                    <TextBlock DockPanel.Dock="Left"
+                                                               Text="Opacity" FontSize="11"
+                                                               Opacity="0.6"
+                                                               VerticalAlignment="Center"
+                                                               Width="48"/>
+                                                    <TextBlock DockPanel.Dock="Right"
+                                                               Text="{Binding Opacity, StringFormat='{}{0:P0}'}"
+                                                               FontSize="11"
+                                                               Opacity="0.6"
+                                                               VerticalAlignment="Center"
+                                                               Width="36"
+                                                               TextAlignment="Right"/>
+                                                    <Slider Minimum="0" Maximum="1"
+                                                            Value="{Binding Opacity}"
+                                                            TickFrequency="0.05"
+                                                            IsSnapToTickEnabled="False"/>
+                                                </DockPanel>
+
+                                                <!-- Row 3: OBB Dimensions -->
+                                                <TextBlock Text="{Binding ObbDimensionsText}"
+                                                           IsVisible="{Binding HasObb}"
+                                                           FontSize="11"
+                                                           Opacity="0.7"
+                                                           Foreground="#4CAF50"
+                                                           Margin="0,2,0,0"/>
+                                            </StackPanel>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Panel>
+                </DockPanel>
+            </Border>
+
+            <!-- Splitter -->
+            <GridSplitter Grid.Column="1" Width="3"
+                          Background="{DynamicResource CardStrokeColorDefaultBrush}"
+                          ResizeBehavior="PreviousAndNext"/>
+
+            <!-- ===== 3D VIEWPORT ===== -->
+            <Border Grid.Column="2" ClipToBounds="True"
+                    Background="Transparent"
+                    Name="ViewportBorder"
+                    PointerPressed="OnViewportPointerPressed"
+                    PointerMoved="OnViewportPointerMoved"
+                    PointerReleased="OnViewportPointerReleased"
+                    PointerWheelChanged="OnViewportPointerWheelChanged">
+                <rendering:Viewport3DControl Name="Viewport"/>
+            </Border>
+        </Grid>
+    </DockPanel>
+</Window>
