@@ -39,6 +39,7 @@ public unsafe class GlExtensions
     public const int GL_LEQUAL = 0x0203;
     public const int GL_INFO_LOG_LENGTH = 0x8B84;
     public const int GL_MULTISAMPLE = 0x809D;
+    public const int GL_CLIP_DISTANCE0 = 0x3000;
 
     // Delegates
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
@@ -93,6 +94,8 @@ public unsafe class GlExtensions
     private delegate void GlUniform1fDelegate(int location, float v0);
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
     private delegate void GlUniform3fDelegate(int location, float v0, float v1, float v2);
+    [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+    private delegate void GlUniform4fDelegate(int location, float v0, float v1, float v2, float v3);
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
     private delegate void GlUniform1iDelegate(int location, int v0);
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
@@ -153,6 +156,7 @@ public unsafe class GlExtensions
     private GlGetUniformLocationDelegate _glGetUniformLocation = null!;
     private GlUniform1fDelegate _glUniform1f = null!;
     private GlUniform3fDelegate _glUniform3f = null!;
+    private GlUniform4fDelegate _glUniform4f = null!;
     private GlUniform1iDelegate _glUniform1i = null!;
     private GlUniformMatrix4fvDelegate _glUniformMatrix4fv = null!;
     private GlDrawElementsDelegate _glDrawElements = null!;
@@ -206,6 +210,7 @@ public unsafe class GlExtensions
         _glGetUniformLocation = GetProc<GlGetUniformLocationDelegate>("glGetUniformLocation");
         _glUniform1f = GetProc<GlUniform1fDelegate>("glUniform1f");
         _glUniform3f = GetProc<GlUniform3fDelegate>("glUniform3f");
+        _glUniform4f = GetProc<GlUniform4fDelegate>("glUniform4f");
         _glUniform1i = GetProc<GlUniform1iDelegate>("glUniform1i");
         _glUniformMatrix4fv = GetProc<GlUniformMatrix4fvDelegate>("glUniformMatrix4fv");
         _glDrawElements = GetProc<GlDrawElementsDelegate>("glDrawElements");
@@ -355,6 +360,7 @@ public unsafe class GlExtensions
 
     public void Uniform1f(int location, float value) => _glUniform1f(location, value);
     public void Uniform3f(int location, float x, float y, float z) => _glUniform3f(location, x, y, z);
+    public void Uniform4f(int location, float x, float y, float z, float w) => _glUniform4f(location, x, y, z, w);
     public void Uniform1i(int location, int value) => _glUniform1i(location, value);
 
     public void UniformMatrix4f(int location, bool transpose, ref OpenTK.Mathematics.Matrix4 matrix)

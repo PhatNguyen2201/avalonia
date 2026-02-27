@@ -2,6 +2,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:vm="using:PNMeshView.ViewModels"
         xmlns:rendering="using:PNMeshView.Rendering"
+        xmlns:views="using:PNMeshView.Views"
         x:Class="PNMeshView.Views.MainWindow"
         x:DataType="vm:MainViewModel"
         Title="PNMeshView"
@@ -79,6 +80,17 @@
 
                     <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
 
+                    <!-- Cross Section Toggle -->
+                    <ToggleButton IsChecked="{Binding IsCrossSectionMode}"
+                                  ToolTip.Tip="Toggle cross-section mode (draw a line to cut)">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="✂️" FontSize="16"/>
+                            <TextBlock Text="Cross Section" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ToggleButton>
+
+                    <Rectangle Width="1" Fill="{DynamicResource CardStrokeColorDefaultBrush}" Margin="4,2"/>
+
                     <!-- Theme Toggle -->
                     <ToggleButton Name="ThemeToggle" Click="OnThemeToggleClick"
                                   ToolTip.Tip="Switch Dark/Light theme">
@@ -103,7 +115,8 @@
                 BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
                 BorderThickness="0,1,0,0">
             <StackPanel Orientation="Horizontal" Spacing="16">
-                <TextBlock Text="Mouse: Left=Rotate | Middle/Right=Pan | Scroll=Zoom"
+                <TextBlock Name="StatusBarHint"
+                           Text="Mouse: Left=Rotate | Middle/Right=Pan | Scroll=Zoom"
                            Opacity="0.5" FontSize="11"/>
             </StackPanel>
         </Border>
@@ -238,16 +251,37 @@
                           Background="{DynamicResource CardStrokeColorDefaultBrush}"
                           ResizeBehavior="PreviousAndNext"/>
 
-            <!-- ===== 3D VIEWPORT ===== -->
-            <Border Grid.Column="2" ClipToBounds="True"
-                    Background="Transparent"
-                    Name="ViewportBorder"
-                    PointerPressed="OnViewportPointerPressed"
-                    PointerMoved="OnViewportPointerMoved"
-                    PointerReleased="OnViewportPointerReleased"
-                    PointerWheelChanged="OnViewportPointerWheelChanged">
-                <rendering:Viewport3DControl Name="Viewport"/>
-            </Border>
+            <!-- ===== 3D VIEWPORT + CROSS-SECTION PANEL ===== -->
+            <Grid Grid.Column="2" RowDefinitions="*,Auto,Auto">
+                <!-- 3D Viewport -->
+                <Border Grid.Row="0" ClipToBounds="True"
+                        Background="Transparent"
+                        Name="ViewportBorder"
+                        PointerPressed="OnViewportPointerPressed"
+                        PointerMoved="OnViewportPointerMoved"
+                        PointerReleased="OnViewportPointerReleased"
+                        PointerWheelChanged="OnViewportPointerWheelChanged">
+                    <rendering:Viewport3DControl Name="Viewport"/>
+                </Border>
+
+                <!-- Cross-section splitter (only visible when cross-section is active) -->
+                <GridSplitter Grid.Row="1" Height="3"
+                              Name="CrossSectionSplitter"
+                              IsVisible="False"
+                              Background="{DynamicResource CardStrokeColorDefaultBrush}"
+                              ResizeBehavior="PreviousAndNext"/>
+
+                <!-- Cross-section 2D panel -->
+                <Border Grid.Row="2"
+                        Name="CrossSectionBorder"
+                        IsVisible="False"
+                        Height="250"
+                        ClipToBounds="True"
+                        BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                        BorderThickness="0,1,0,0">
+                    <views:CrossSectionPanel Name="CrossSectionView"/>
+                </Border>
+            </Grid>
         </Grid>
     </DockPanel>
 </Window>

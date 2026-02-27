@@ -14,6 +14,8 @@ public class ShaderProgram
     public int LocObjectColor { get; private set; }
     public int LocOpacity { get; private set; }
     public int LocIsWireframe { get; private set; }
+    public int LocClipPlane { get; private set; }
+    public int LocClipEnabled { get; private set; }
 
     private const string VertexShaderSource = @"
 #version 330 core
@@ -23,17 +25,27 @@ layout(location = 1) in vec3 aNormal;
 uniform mat4 uModel;
 uniform mat4 uView;
 uniform mat4 uProjection;
+uniform vec4 uClipPlane;
+uniform int uClipEnabled;
 
 out vec3 vNormalViewSpace;
 out vec3 vFragPosViewSpace;
 
 void main() {
-    vec4 viewPos = uView * uModel * vec4(aPosition, 1.0);
+    vec4 worldPos = uModel * vec4(aPosition, 1.0);
+    vec4 viewPos = uView * worldPos;
     vFragPosViewSpace = viewPos.xyz;
     // Normal matrix = transpose(inverse(View * Model)) applied to normal
     mat3 normalMatrix = mat3(transpose(inverse(uView * uModel)));
     vNormalViewSpace = normalMatrix * aNormal;
     gl_Position = uProjection * viewPos;
+
+    // Clip distance: positive = keep, negative = discard
+    if (uClipEnabled == 1) {
+        gl_ClipDistance[0] = dot(worldPos, uClipPlane);
+    } else {
+        gl_ClipDistance[0] = 1.0;
+    }
 }
 ";
 
@@ -103,6 +115,8 @@ void main() {
         LocObjectColor = gl.GetUniformLocation(ProgramId, "uObjectColor");
         LocOpacity = gl.GetUniformLocation(ProgramId, "uOpacity");
         LocIsWireframe = gl.GetUniformLocation(ProgramId, "uIsWireframe");
+        LocClipPlane = gl.GetUniformLocation(ProgramId, "uClipPlane");
+        LocClipEnabled = gl.GetUniformLocation(ProgramId, "uClipEnabled");
     }
 
     public void Use(GlExtensions gl)

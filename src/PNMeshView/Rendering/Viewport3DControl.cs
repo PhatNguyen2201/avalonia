@@ -31,6 +31,13 @@ public class Viewport3DControl : OpenGlControlBase
     private bool _isMiddleDragging;
     private bool _isRightDragging;
 
+    // Cross-section state
+    private bool _clipEnabled;
+    private Vector4 _clipPlane;
+    private GlGridMesh? _gridMesh;
+    private (Vector4 plane, Vector3 center, float radius)? _pendingGridUpdate;
+    private bool _pendingGridClear;
+
     public Viewport3DControl()
     {
         // Required for receiving pointer/keyboard events in Avalonia
@@ -156,6 +163,54 @@ public class Viewport3DControl : OpenGlControlBase
         RequestNextFrameRendering();
     }
 
+    /// <summary>
+    /// Set the clipping plane for cross-section rendering.
+    /// Also creates the grid mesh visualization.
+    /// </summary>
+    public void SetClipPlane(Vector4 clipPlane, Vector3 sceneCenter, float sceneRadius)
+    {
+        _clipPlane = clipPlane;
+        _clipEnabled = true;
+        _pendingGridUpdate = (clipPlane, sceneCenter, sceneRadius);
+        RequestNextFrameRendering();
+    }
+
+    /// <summary>
+    /// Clear the clipping plane and remove the grid visualization.
+    /// </summary>
+    public void ClearClipPlane()
+    {
+        _clipEnabled = false;
+        _pendingGridClear = true;
+        RequestNextFrameRendering();
+    }
+
+    /// <summary>
+    /// Get the scene bounding box center and radius.
+    /// </summary>
+    public (Vector3 center, float radius) GetSceneBounds()
+    {
+        if (SceneObjects.Count == 0)
+            return (Vector3.Zero, 1f);
+
+        var min = new Vector3(float.MaxValue);
+        var max = new Vector3(float.MinValue);
+
+        foreach (var obj in SceneObjects)
+        {
+            if (!obj.IsVisible) continue;
+            min = Vector3.ComponentMin(min, obj.Mesh.BoundsMin);
+            max = Vector3.ComponentMax(max, obj.Mesh.BoundsMax);
+        }
+
+        if (min.X > max.X)
+            return (Vector3.Zero, 1f);
+
+        var center = (min + max) * 0.5f;
+        float radius = (max - min).Length * 0.5f;
+        return (center, radius);
+    }
+
     // ============ OpenGL lifecycle ============
 
     protected override void OnOpenGlInit(GlInterface glInterface)
@@ -182,6 +237,9 @@ public class Viewport3DControl : OpenGlControlBase
         foreach (var obbMesh in _obbMeshes.Values)
             obbMesh.Dispose(_gl);
         _obbMeshes.Clear();
+
+        _gridMesh?.Dispose(_gl);
+        _gridMesh = null;
 
         _shader.Dispose(_gl);
         _isInitialized = false;
@@ -244,6 +302,23 @@ public class Viewport3DControl : OpenGlControlBase
             }
         }
 
+        // Process pending grid updates
+        if (_pendingGridClear)
+        {
+            _gridMesh?.Dispose(_gl);
+            _gridMesh = null;
+            _pendingGridClear = false;
+        }
+
+        if (_pendingGridUpdate.HasValue)
+        {
+            var (plane, center, radius) = _pendingGridUpdate.Value;
+            _gridMesh?.Dispose(_gl);
+            var normal = new Vector3(plane.X, plane.Y, plane.Z);
+            _gridMesh = GlGridMesh.Create(_gl, center, normal, radius * 1.2f, 30);
+            _pendingGridUpdate = null;
+        }
+
         var scaling = this.VisualRoot switch
         {
             Avalonia.Controls.TopLevel topLevel => topLevel.RenderScaling,
@@ -265,6 +340,19 @@ public class Viewport3DControl : OpenGlControlBase
         _shader.Use(_gl);
         _gl.UniformMatrix4f(_shader.LocView, false, ref view);
         _gl.UniformMatrix4f(_shader.LocProjection, false, ref projection);
+
+        // Set clip plane uniforms
+        if (_clipEnabled)
+        {
+            _gl.Enable(GlExtensions.GL_CLIP_DISTANCE0);
+            _gl.Uniform1i(_shader.LocClipEnabled, 1);
+            _gl.Uniform4f(_shader.LocClipPlane, _clipPlane.X, _clipPlane.Y, _clipPlane.Z, _clipPlane.W);
+        }
+        else
+        {
+            _gl.Disable(GlExtensions.GL_CLIP_DISTANCE0);
+            _gl.Uniform1i(_shader.LocClipEnabled, 0);
+        }
 
         // Set wireframe mode
         if (_isWireframe)
@@ -330,6 +418,10 @@ public class Viewport3DControl : OpenGlControlBase
             _gl.PolygonMode(GlExtensions.GL_FRONT_AND_BACK, GlExtensions.GL_FILL);
         }
 
+        // Disable clipping for overlays (OBB + grid)
+        _gl.Disable(GlExtensions.GL_CLIP_DISTANCE0);
+        _gl.Uniform1i(_shader.LocClipEnabled, 0);
+
         // Render OBB wireframe boxes
         if (_showObb)
         {
@@ -353,6 +445,26 @@ public class Viewport3DControl : OpenGlControlBase
             }
 
             _gl.LineWidth(1.0f);
+        }
+
+        // Render cross-section grid plane
+        if (_clipEnabled && _gridMesh != null)
+        {
+            _gl.Enable(GlExtensions.GL_BLEND);
+            _gl.BlendFunc(GlExtensions.GL_SRC_ALPHA, GlExtensions.GL_ONE_MINUS_SRC_ALPHA);
+            _gl.DepthMask(false);
+            _gl.LineWidth(1.0f);
+
+            var identity = Matrix4.Identity;
+            _gl.UniformMatrix4f(_shader.LocModel, false, ref identity);
+            _gl.Uniform3f(_shader.LocObjectColor, 1.0f, 0.5f, 0.15f); // Orange color for grid
+            _gl.Uniform1f(_shader.LocOpacity, 0.6f);
+            _gl.Uniform1i(_shader.LocIsWireframe, 1);
+
+            _gridMesh.Draw(_gl);
+
+            _gl.DepthMask(true);
+            _gl.Disable(GlExtensions.GL_BLEND);
         }
     }
 

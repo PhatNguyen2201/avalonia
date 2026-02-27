@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PNMeshView")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca31ae5bc6bb2c4baf4c517b2930b04cd7d4d356")]
 [assembly: System.Reflection.AssemblyProductAttribute("PNMeshView")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PNMeshView")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -5,6 +5,7 @@ using Avalonia.Media;
 using PNMeshView.Models;
 using PNMeshView.Parsers;
 using PNMeshView.Rendering;
+using OpenTK.Mathematics;
 
 namespace PNMeshView.ViewModels;
 
@@ -19,6 +20,12 @@ public partial class MainViewModel : ObservableObject
 
     [ObservableProperty]
     private bool _showObb = true;
+
+    [ObservableProperty]
+    private bool _isCrossSectionMode;
+
+    [ObservableProperty]
+    private CrossSectionResult? _crossSectionResult;
 
     [ObservableProperty]
     private string _statusText = "Ready — Drop or open 3D files (STL, OBJ, PLY)";
@@ -57,6 +64,87 @@ public partial class MainViewModel : ObservableObject
         if (_viewport != null)
         {
             _viewport.ShowObb = value;
+        }
+    }
+
+    partial void OnIsCrossSectionModeChanged(bool value)
+    {
+        if (!value)
+        {
+            // Exiting cross-section mode: clear clip plane and result
+            _viewport?.ClearClipPlane();
+            CrossSectionResult = null;
+            StatusText = Objects.Count > 0
+                ? $"{Objects.Count} object(s) in scene"
+                : "Ready — Drop or open 3D files (STL, OBJ, PLY)";
+        }
+        else
+        {
+            StatusText = "Cross-section mode: Draw a line on the viewport";
+        }
+    }
+
+    /// <summary>
+    /// Apply a cross-section cut from a drawn line on the viewport.
+    /// </summary>
+    public void ApplyCrossSection(Vector4 clipPlane)
+    {
+        if (_viewport == null || Objects.Count == 0) return;
+
+        var (center, radius) = _viewport.GetSceneBounds();
+
+        // Set clip plane on viewport for GL rendering
+        _viewport.SetClipPlane(clipPlane, center, radius);
+
+        // Compute 2D cross-section for all visible meshes
+        var allSegments = new List<(Vector2 A, Vector2 B)>();
+        CrossSectionResult? firstResult = null;
+
+        foreach (var obj in Objects)
+        {
+            if (!obj.Model.IsVisible) continue;
+
+            var result = CrossSectionCalculator.Compute(obj.Model.Mesh, clipPlane);
+            if (result.Segments.Count > 0)
+            {
+                if (firstResult == null)
+                    firstResult = result;
+
+                allSegments.AddRange(result.Segments);
+            }
+        }
+
+        if (firstResult != null && allSegments.Count > 0)
+        {
+            // Merge all segments into one result
+            var merged = new CrossSectionResult
+            {
+                Segments = allSegments,
+                ClipPlane = clipPlane,
+                PlaneOrigin = firstResult.PlaneOrigin,
+                PlaneNormal = firstResult.PlaneNormal,
+                PlaneU = firstResult.PlaneU,
+                PlaneV = firstResult.PlaneV,
+            };
+
+            // Recompute bounds for merged segments
+            var boundsMin = new Vector2(float.MaxValue);
+            var boundsMax = new Vector2(float.MinValue);
+            foreach (var (a, b) in allSegments)
+            {
+                boundsMin = Vector2.ComponentMin(boundsMin, Vector2.ComponentMin(a, b));
+                boundsMax = Vector2.ComponentMax(boundsMax, Vector2.ComponentMax(a, b));
+            }
+            merged.BoundsMin = boundsMin;
+            merged.BoundsMax = boundsMax;
+
+            CrossSectionResult = merged;
+            StatusText = $"Cross-section: {allSegments.Count} segments";
+        }
+        else
+        {
+            CrossSectionResult = null;
+            StatusText = "Cross-section: No intersection found";
         }
     }
 
@@ -175,4 +263,3 @@ public partial class MainViewModel : ObservableObject
         }
     }
 }
-
